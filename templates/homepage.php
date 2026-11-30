@@ -1,6 +1,9 @@
-<?php $title = 'Lucie Castel'; ?>
+<?php 
+$title = 'Lucie Castel';
+$css = '<link href="./assets/css/homepage.css" rel="stylesheet" />';
+?>
 
-<link href="./assets/css/homepage.css" rel="stylesheet" />
+
 
 <?php ob_start(); ?>
 
