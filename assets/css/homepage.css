@@ -3,7 +3,12 @@
     max-width: 750px;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+}
+
+.highlighted-book-page {
     display: block;
     margin: auto;
     margin-top: 25px;
+    width: 100%;
+    max-width: 750px;
 }
