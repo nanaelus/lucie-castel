@@ -9,18 +9,24 @@
     <?=  $css ?? ""; ?>
 </head>
 
-<body>
-    <nav class="menu">
-        <div id="logo"><a href="index.php">Logo</a></div>
-        <ul>
-            <li><a href="?action=tous-mes-livres">Livres</a></li>
-            <li><a href="?action=toutes-mes-illustrations">Illustrations</a></li>
-            <li><a href="?tous-mes-ateliers">Ateliers</a></li>
-            <li><a href="?action=contact">Contact</a></li>
-        </ul>
+<body> <!-- TODO Faire un grid en css pour avoir le menu et le contenu qui s'ajustent div class=container / div class menu + div class=content -->
+
+<div class="container">
+    <nav>
+        <div class="menu">
+            <div id="logo"><a href="index.php"><img src="assets/img/logo.png"></a></div>
+            <ul>
+                <li class="nav-li"><a class="nav-link" href="?action=tous-mes-livres">livres</a></li>
+                <li class="nav-li"><a class="nav-link" href="?action=toutes-mes-illustrations">illustrations</a></li>
+                <li class="nav-li"><a class="nav-link" href="?tous-mes-ateliers">ateliers</a></li>
+                <li class="nav-li"><a class="nav-link" href="?action=contact">contact</a></li>
+            </ul>
+        </div>
     </nav>
     <div class="content">
         <?= $content ?>
     </div>
+</div>
+    
 </body>
 </html>
