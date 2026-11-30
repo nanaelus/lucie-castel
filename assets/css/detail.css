@@ -1,27 +1,29 @@
 main {
     display: flex;
     flex: 1;
+    padding-top: 25px;
+    justify-content: space-around;
 }
 
-.book-pictures {
+.detail-pictures {
     display: flex;
     flex-direction: column;
-    flex-basis: 55%;
+    flex-basis: 50%;
     gap: 20px;
 }
 
-.book-pictures img {
+.detail-pictures img {
     width: 100%;
     max-width: auto;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 1/1;
     object-fit: cover;
     display: block;
 }
 
-.about-book {
-    background: blueviolet;
+.about {
+    /* background: blueviolet; */
     flex-basis: 20%;
     margin-left: 50px;
-    padding: 2em;
+    padding: 0 2em;
 }
 

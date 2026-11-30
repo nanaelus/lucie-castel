@@ -15,7 +15,7 @@
     display: flex;
     flex-direction: column;
     padding: 25px;
-    background-color: pink; /*TODO unset background-color */
+    /*background-color: pink; /*TODO unset background-color */
     position: sticky;
     top: 20px;
     font-size: 2em;
@@ -43,5 +43,5 @@
 }
 
 .content {
-    background-color: greenyellow /* TODO unset background-color */
+    /*background-color: greenyellow /* TODO unset background-color */
 }

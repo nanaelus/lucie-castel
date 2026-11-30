@@ -1,14 +1,17 @@
-<?php $title = 'Lucie Castel'; ?>
+<?php 
+$title = 'Lucie Castel';
+$css = '<link href="./assets/css/detail.css" rel="stylesheet" />';
+?>
 
 <?php ob_start(); ?>
-<link href="./assets/css/book.css" rel="stylesheet" />
+
 <main>
-    <div class="book-pictures">
+    <div class="detail-pictures">
         <?php foreach ($book->medias as $m) { ?>
             <img src="<?= $m; ?>">
         <?php } ?>
     </div>
-    <div class="about-book">
+    <div class="about">
         <h1><?php echo $book->getName(); ?></h1>
         <p>Date: <?php echo $book->getDate(); ?></p>
         <p>Attendees: <?php echo $book->getAttendees(); ?></p>
