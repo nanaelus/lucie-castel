@@ -13,10 +13,10 @@ $css = '<link href="./assets/css/detail.css" rel="stylesheet" />';
     </div>
     <div class="about">
         <h1><?php echo $book->getName(); ?></h1>
-        <p>Date: <?php echo $book->getDate(); ?></p>
-        <p>Attendees: <?php echo $book->getAttendees(); ?></p>
-        <p>Summary: <?php echo $book->getSummary(); ?></p>
+        <p><?php echo $book->getAttendees(); ?></p>
+        <p><?php echo $book->getSummary(); ?></p>
         <p>ISBN: <?php echo $book->getIsbn(); ?></p>
+        <p>Plus d'info<p>
     </div>
 
 </main>

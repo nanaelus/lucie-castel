@@ -8,7 +8,7 @@ main {
 .detail-pictures {
     display: flex;
     flex-direction: column;
-    flex-basis: 45%;
+    flex-basis: 50%;
     gap: 20px;
 }
 
@@ -16,7 +16,7 @@ main {
     width: 100%;
     max-width: auto;
     aspect-ratio: 1/1;
-    object-fit: cover;
+    object-fit: fill;
     display: block;
 }
 
@@ -25,4 +25,13 @@ main {
     flex-basis: 20%;
     margin-left: 50px;
     padding: 0 2em;
+}
+
+
+h1 {
+    margin-bottom: 20px;
+}
+
+p {
+    margin: 20px 0;
 }

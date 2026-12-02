@@ -9,6 +9,7 @@
     grid-template-columns: 4fr 24fr;
     margin: 20px;
     font-family: liberation, sans-serif;
+    font-size: 1.5rem;
 }
 
 .menu {
@@ -18,7 +19,7 @@
     /*background-color: pink; /*TODO unset background-color */
     position: sticky;
     top: 20px;
-    font-size: 2em;
+    font-size: 2.5rem;
 }
 
 #logo {
@@ -40,8 +41,4 @@
 
 .nav-li {
     padding: 5px;
-}
-
-.content {
-    /*background-color: greenyellow /* TODO unset background-color */
 }
