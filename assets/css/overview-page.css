@@ -7,9 +7,16 @@ main {
     padding: 25px
 }
 
+.book a {
+    display: block;
+}
+
 .item-img {
+    display: block;
     width: 100%;
-    max-width: 1000px;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
 }
 
 @media (max-width: 900px) {
