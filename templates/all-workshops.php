@@ -1,21 +1,19 @@
-<?php $title = 'Lucie Castel'; ?>
+<?php 
+$title = 'Lucie Castel';
+$css = "<link href='./assets/css/workshop.css' rel='stylesheet' />";
+?>
 
 <?php ob_start(); ?>
-<link href="./assets/css/workshop.css" rel="stylesheet" />
-
+<header>
+        <img src="<?= $banner ; ?>" alt="Bannière de la page">
+</header>
 <main>
-    <banner>
-        <img src="<?= $banner ; ?>">
-    </banner>
-        
-    <div class="about-workshop">
-        <?php foreach ($workshops as $w) { ?>
-            <div>
-                <h3><?= $w->getType() ; ?></h3>
-                <p><?= $w->getDescription() ; ?></p>
-            </div>
-        <?php } ?>
-    </div>
+    <?php foreach ($workshops as $w) { ?>
+        <section>
+            <h2><?= $w->getType() ; ?></h3>
+            <p><?= $w->getDescription() ; ?></p>
+</section>
+    <?php } ?>
 </main>
 
 

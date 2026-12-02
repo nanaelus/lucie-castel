@@ -1,15 +1,16 @@
-main {
-    display: flex;
-    flex-direction: column;
+header img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 300px;    
+    object-fit: cover;
+    margin: 25px 0;
 }
 
-banner img{
-  max-width: 1500px;
-  margin-left: 10em;
-  padding: 0px 50px;
+section {
+    padding: 20px 0;
 }
 
-.about-workshop {
-    margin: 50px;
-    padding: 50px;
+h2 {
+    margin-bottom: 5px;
 }

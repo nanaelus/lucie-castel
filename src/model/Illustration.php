@@ -59,7 +59,7 @@ class IllustrationRepository
                 $row['french_date'],
                 $row['description']
             );
-            $illustration->file_path = $media->getMainMediaByEntityIdAndType($illustration->getId(), 'illustration');
+            $illustration->file_path = $media->getMediasByEntityIdAndType($illustration->getId(), 'illustration');
             $illustrations[] = $illustration;
         }
         if (empty($illustrations)) {

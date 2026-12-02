@@ -1,0 +1,42 @@
+main {
+    display: flex;
+    flex: 1;
+    padding-top: 25px;
+    justify-content: space-around;
+}
+
+.detail-pictures {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 50%;
+    gap: 20px;
+}
+
+.detail-pictures img {
+    width: 100%;
+    max-width: auto;
+    aspect-ratio: 1/1;
+    object-fit: fill;
+    display: block;
+}
+
+.about {
+    flex-basis: 20%;
+    margin-left: 50px;
+    padding: 0 2em;
+    position: sticky;
+}
+
+.sticky {
+    position: sticky;
+    top: 45px;
+}
+
+
+h1 {
+    margin-bottom: 20px;
+}
+
+p {
+    margin: 20px 0;
+}

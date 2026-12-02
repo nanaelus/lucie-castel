@@ -1,11 +1,14 @@
 .homepage-image {
     width: 100%;
-    max-width: 900px;
+    max-width: 750px;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    display: block;
 }
 
-.content {
-    display: flex;
+.highlighted-book-page {
+    display: block;
+    margin: auto;
+    margin-top: 25px;
+    width: 100%;
+    max-width: 750px;
 }
