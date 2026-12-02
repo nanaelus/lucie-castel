@@ -29,11 +29,9 @@
 
     <footer>
         <div>
-            <p>2026 © Lucie Castel | <a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+            <p>2026 © Lucie Castel | <a class="nav-link" href="#">Mentions légales</a> | <a class="nav-link" href="#">Politique de confidentialité</a></p>
         </div>
     </footer>
 </body>
-
-
 
 </html>
