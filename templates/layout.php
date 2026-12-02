@@ -9,24 +9,31 @@
     <?=  $css ?? ""; ?>
 </head>
 
-<body> <!-- TODO Faire un grid en css pour avoir le menu et le contenu qui s'ajustent div class=container / div class menu + div class=content -->
-
-<div class="container">
-    <nav>
-        <div class="menu">
-            <div id="logo"><a href="index.php"><img src="assets/img/logo.png"></a></div>
-            <ul>
-                <li class="nav-li"><a class="nav-link" href="?action=tous-mes-livres">livres</a></li>
-                <li class="nav-li"><a class="nav-link" href="?action=toutes-mes-illustrations">illustrations</a></li>
-                <li class="nav-li"><a class="nav-link" href="?tous-mes-ateliers">ateliers</a></li>
-                <li class="nav-li"><a class="nav-link" href="?action=contact">contact</a></li>
-            </ul>
+<body>
+    <div class="container">
+        <nav>
+            <div class="menu">
+                <div id="logo"><a href="index.php"><img src="assets/img/logo.png"></a></div>
+                <ul>
+                    <li class="nav-li"><a class="nav-link" href="?action=tous-mes-livres">livres</a></li>
+                    <li class="nav-li"><a class="nav-link" href="?action=toutes-mes-illustrations">illustrations</a></li>
+                    <li class="nav-li"><a class="nav-link" href="?tous-mes-ateliers">ateliers</a></li>
+                    <li class="nav-li"><a class="nav-link" href="?action=contact">contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="content">
+            <?= $content ?>
         </div>
-    </nav>
-    <div class="content">
-        <?= $content ?>
     </div>
-</div>
-    
+
+    <footer>
+        <div>
+            <p>2026 © Lucie Castel | <a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+        </div>
+    </footer>
 </body>
+
+
+
 </html>
