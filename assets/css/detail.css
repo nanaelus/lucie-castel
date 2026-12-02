@@ -21,10 +21,15 @@ main {
 }
 
 .about {
-    /* background: blueviolet; */
     flex-basis: 20%;
     margin-left: 50px;
     padding: 0 2em;
+    position: sticky;
+}
+
+.sticky {
+    position: sticky;
+    top: 45px;
 }
 
 

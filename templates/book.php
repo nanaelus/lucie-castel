@@ -12,12 +12,15 @@ $css = '<link href="./assets/css/detail.css" rel="stylesheet" />';
         <?php } ?>
     </div>
     <div class="about">
-        <h1><?php echo $book->getName(); ?></h1>
-        <p><?php echo $book->getAttendees(); ?></p>
-        <p><?php echo $book->getSummary(); ?></p>
-        <p>ISBN: <?php echo $book->getIsbn(); ?></p>
-        <p>Plus d'info<p>
+        <div class="sticky">
+            <h1><?php echo $book->getName(); ?></h1>
+            <p><?php echo $book->getAttendees(); ?></p>
+            <p><?php echo $book->getSummary(); ?></p>
+            <p>ISBN: <?php echo $book->getIsbn(); ?></p>
+            <p>Plus d'info<p>
+        </div>
     </div>
+    
 
 </main>
 

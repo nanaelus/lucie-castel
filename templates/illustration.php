@@ -12,9 +12,11 @@ $css = '<link href="./assets/css/detail.css" rel="stylesheet" />';
         <?php } ?>
     </div>
     <div class="about">
-        <h1><?= $illustration->getName(); ?></h1>
-        <p>Date: <?= $illustration->getDate(); ?></p>
-        <p>Description : <?= $illustration->getDescription(); ?></p>
+        <div class="sticky">
+            <h1><?= $illustration->getName(); ?></h1>
+            <p>Date: <?= $illustration->getDate(); ?></p>
+            <p>Description : <?= $illustration->getDescription(); ?></p>
+        </div>
     </div>
 </main>
 
