@@ -20,7 +20,7 @@ class AllBooks
 
         $books = $BookRepository->getBooks();
 
-        require('templates/allBooks.php');
+        require('templates/all-books.php');
     }
     
 }
