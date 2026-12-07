@@ -55,6 +55,15 @@ body {
     padding: 5px;
 }
 
+.nav-link:hover {
+    color: grey;
+}
+
+.burger-menu,
+.menu-toggle {
+    display: none;
+}
+
 footer {
     text-align: center;
     font-size: 1.2rem;
@@ -65,4 +74,34 @@ footer {
 
 footer p {
     margin-bottom: 0;
+}
+
+
+@media screen and (max-width: 400px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr auto;
+    }
+
+    .menu {
+        position: static;
+        top: auto;
+        padding: 10px;
+        font-size: 1.5rem;
+    }
+
+    .menu ul {
+        display: none;
+    }
+
+    .burger-menu {
+        display: block;
+        font-size: 2rem;
+        cursor: pointer;
+        
+    }
+
+    .menu-toggle:checked + .burger-menu + nav .menu ul {
+        display: flex;
+    }
 }
