@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
     <title><?= $title ?></title>
-    <link href="./assets/css/main.css" rel="stylesheet" />
+    <link href="<?= BASE_URL ?>/assets/css/main.css" rel="stylesheet" />
     <?=  $css ?? ""; ?>
 </head>
 
@@ -16,13 +16,13 @@
 
         <nav>
             <div class="menu">
-                <div id="logo"><a href="index.php"><img src="assets/img/logo.png" alt="Logo et retour à l'accueil"></a></div>
+                <div id="logo"><a href="<?= BASE_URL ?>"><img src="<?= BASE_URL ?>/assets/img/logo.png" alt="Logo et retour à l'accueil"></a></div>
                 <ul>
-                    <li class="nav-li"><a class="nav-link" href="?action=tous-mes-livres">livres</a></li>
-                    <li class="nav-li"><a class="nav-link" href="?action=toutes-mes-illustrations">illustrations</a></li>
-                    <li class="nav-li"><a class="nav-link" href="?action=tous-mes-ateliers">ateliers</a></li>
+                    <li class="nav-li"><a class="nav-link" href="<?= BASE_URL ?>/mes-livres">livres</a></li>
+                    <li class="nav-li"><a class="nav-link" href="<?= BASE_URL ?>/mes-illustrations">illustrations</a></li>
+                    <li class="nav-li"><a class="nav-link" href="<?= BASE_URL ?>/mes-ateliers">ateliers</a></li>
                     <li class="nav-li"><a class="nav-link" href="https://www.instagram.com/lucie_castel_/" target="_blank">instagram</a></li>
-                    <li class="nav-li"><a class="nav-link" href="?action=contact">contact</a></li>
+                    <li class="nav-li"><a class="nav-link" href="<?= BASE_URL ?>/contact">contact</a></li>
                 </ul>
             </div>
         </nav>
@@ -35,7 +35,7 @@
 
     <footer>
         <div>
-            <p>2026 © Lucie Castel | <a class="nav-link" href="?action=mentions-legales">Mentions légales</a> | <a class="nav-link" href="?action=politique-confidentialite">Politique de confidentialité</a></p>
+            <p>2026 © Lucie Castel | <a class="nav-link" href="<?= BASE_URL ?>/mentions-legales">Mentions légales</a> | <a class="nav-link" href="<?= BASE_URL ?>/politique-confidentialite">Politique de confidentialité</a></p>
         </div>
     </footer>
 </body>

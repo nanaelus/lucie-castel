@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Ne pas toucher aux vrais fichiers/dossiers (images, CSS, JS...)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# /action/slug  ->  index.php?action=action&slug=slug
+RewriteRule ^([a-z0-9-]+)/([a-z0-9-]+)/?$ index.php?action=$1&slug=$2 [L,QSA]
+
+# /action  ->  index.php?action=action
+RewriteRule ^([a-z0-9-]+)/?$ index.php?action=$1 [L,QSA]

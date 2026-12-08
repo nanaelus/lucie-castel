@@ -1,4 +1,5 @@
 <?php
+define('BASE_URL', '/site-lucie');
 
 require_once('src/controllers/Homepage.php');
 require_once('src/controllers/AllBooks.php');
@@ -26,19 +27,19 @@ use Application\Controllers\PageController\PageController;
 
 try {
     if (isset($_GET['action']) && $_GET['action'] !== '') {
-        if ($_GET['action'] === 'tous-mes-livres') {
+        if ($_GET['action'] === 'mes-livres') {
             if(isset($_GET['slug']) && $_GET['slug'] !== '') {
                 (new Book())->execute($_GET['slug']);
             } else {
                 (new AllBooks())->execute();
             }
-        } elseif ($_GET['action'] === 'toutes-mes-illustrations') {
+        } elseif ($_GET['action'] === 'mes-illustrations') {
             if(isset($_GET['slug']) && $_GET['slug'] !== '') {
                 (new Illustration())->execute($_GET['slug']);
             } else {
                 (new AllIllustrations())->execute();
             }
-        } elseif ($_GET['action'] === 'tous-mes-ateliers') {
+        } elseif ($_GET['action'] === 'mes-ateliers') {
             (new AllWorkshops())->execute();
         } elseif ($_GET['action'] === 'contact') {
             (new Contact())->execute();
