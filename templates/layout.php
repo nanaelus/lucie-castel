@@ -16,7 +16,7 @@
 
         <nav>
             <div class="menu">
-                <div id="logo"><a href="index.php"><img src="assets/img/logo.png"></a></div>
+                <div id="logo"><a href="index.php"><img src="assets/img/logo.png" alt="Logo et retour à l'accueil"></a></div>
                 <ul>
                     <li class="nav-li"><a class="nav-link" href="?action=tous-mes-livres">livres</a></li>
                     <li class="nav-li"><a class="nav-link" href="?action=toutes-mes-illustrations">illustrations</a></li>

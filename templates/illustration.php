@@ -8,7 +8,7 @@ $css = '<link href="./assets/css/detail.css" rel="stylesheet" />';
 <main>
     <div class="detail-pictures">
         <?php foreach ($illustration->medias as $m) { ?>
-            <img src="<?= $m ; ?>">
+            <img src="<?= $m ; ?>" alt="Illustration : <?= $illustration->getName(); ?>" title="<?= $illustration->getName(); ?>">
         <?php } ?>
     </div>
     <div class="about">

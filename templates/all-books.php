@@ -10,7 +10,7 @@ $css = '<link href="./assets/css/overview-page.css" rel="stylesheet" />';
 <?php if ($books) {
     foreach ($books as $b) { ?>
     <div class="book">
-        <a href="index.php?action=tous-mes-livres&id=<?= $b->getId() ?>"><img class="item-img" src="<?= $b->file_path ? $b->file_path : 'assets/img/none.jpg' ?>" alt="Couverture du livre <?= $b->getName() ?>"></a>
+        <a href="index.php?action=tous-mes-livres&id=<?= $b->getId() ?>"><img class="item-img" src="<?= $b->file_path ? $b->file_path : 'assets/img/none.jpg' ?>" alt="Couverture du livre <?= $b->getName() ?>" title="<?= $b->getName() ?>"></a>
     </div>
     <?php } 
 } else {
