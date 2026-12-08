@@ -19,7 +19,7 @@ class Homepage
     {
         $randomBook = $this->getRandomBook();
 
-        require_once('templates/homepage.php');
+        require_once('templates/front/homepage.php');
     }
 
     public function getRandomBook(): ?Book

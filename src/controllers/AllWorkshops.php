@@ -21,6 +21,6 @@ class AllWorkshops
         $workshops = $workshopRepository->getWorkshops();
         $banner = $workshopRepository->getBanner();
 
-        require('templates/all-workshops.php');
+        require('templates/front/all-workshops.php');
     }
 }

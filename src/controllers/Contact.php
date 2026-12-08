@@ -8,6 +8,6 @@ class Contact
 {
     public function execute(): void
     {
-        require('templates/contact.php');
+        require('templates/front/contact.php');
     }
 }

@@ -18,7 +18,7 @@ class Illustration
         $illustration = $illustrationRepository->getIllustrationById($id);
 
         if($illustration) {
-            require('templates/illustration.php');
+            require('templates/front/illustration.php');
         } else {
             (new AllIllustration())->execute();
         }

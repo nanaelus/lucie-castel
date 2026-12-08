@@ -20,6 +20,6 @@ class AllIllustrations
 
         $illustrations = $IllustrationRepository->getIllustrations();
 
-        require('templates/all-illustrations.php');
+        require('templates/front/all-illustrations.php');
     }
 }
