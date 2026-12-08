@@ -20,7 +20,7 @@ class Book
         $book = $BookRepository->getBookById($id);
         
         if($book) {
-            require('templates/book.php');
+            require('templates/front/book.php');
         } else {
             (new AllBooks())->execute();     
         }

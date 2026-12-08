@@ -10,10 +10,10 @@ class PageController
     {
         switch ($page) {
             case 'mentions-legales':
-                require_once('templates/legal-notices.php');
+                require_once('templates/front/legal-notices.php');
                 break;
             case 'politique-confidentialite':
-                require_once('templates/privacy-policy.php');
+                require_once('templates/front/privacy-policy.php');
                 break;
             default:
                 throw new \Exception('Page not found');

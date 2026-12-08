@@ -38,6 +38,8 @@ try {
             } else {
                 (new AllIllustrations())->execute();
             }
+        } elseif ($_GET['action'] === 'tous-mes-ateliers') {
+            (new AllWorkshops())->execute();
         } elseif ($_GET['action'] === 'contact') {
             (new Contact())->execute();
         } elseif ($_GET['action'] === 'mail') {
@@ -47,10 +49,7 @@ try {
         } elseif ($_GET['action'] === 'politique-confidentialite') {
             (new PageController())->execute('politique-confidentialite');
         }
-    } elseif (isset($_GET['tous-mes-ateliers'])) {
-        (new AllWorkshops())->execute();
-    }
-    else {
+    } else {
         (new Homepage())->execute();
     }
 } catch (Exception $e) {

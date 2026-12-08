@@ -20,7 +20,7 @@
                 <ul>
                     <li class="nav-li"><a class="nav-link" href="?action=tous-mes-livres">livres</a></li>
                     <li class="nav-li"><a class="nav-link" href="?action=toutes-mes-illustrations">illustrations</a></li>
-                    <li class="nav-li"><a class="nav-link" href="?tous-mes-ateliers">ateliers</a></li>
+                    <li class="nav-li"><a class="nav-link" href="?action=tous-mes-ateliers">ateliers</a></li>
                     <li class="nav-li"><a class="nav-link" href="https://www.instagram.com/lucie_castel_/" target="_blank">instagram</a></li>
                     <li class="nav-li"><a class="nav-link" href="?action=contact">contact</a></li>
                 </ul>
