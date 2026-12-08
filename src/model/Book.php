@@ -112,17 +112,17 @@ class BookRepository
         return $books;
     }
 
-    public function getBookById(int $id): ?Book
+    public function getBookBySlug(string $slug): ?Book
     {
         $media = new Media();
         $media->connection = new DatabaseConnection();
         $statement = $this->connection->getConnection()->query(
-            "SELECT id, name, DATE_FORMAT(date, '%d-%m-%y') AS french_date, attendees, summary, isbn, slug FROM book WHERE id = $id"
+            "SELECT id, name, DATE_FORMAT(date, '%d-%m-%y') AS french_date, attendees, summary, isbn, slug FROM book WHERE slug = '$slug'"
         );
         $row = $statement->fetch();
         if ($row) {
             $book = new Book($row['id'], $row['name'], $row['french_date'], $row['attendees'], $row['summary'], $row['isbn'], $row['slug']);
-            $book->medias = $media->getMediasByEntityIdAndType($id, 'book');
+            $book->medias = $media->getMediasByEntityIdAndType($book->getId(), 'book');
             return $book;
         }
         return null;

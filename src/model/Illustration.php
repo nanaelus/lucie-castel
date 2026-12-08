@@ -16,7 +16,8 @@ class Illustration
         private int $id,
         private string $name,
         private ?string $date,
-        private ?string $description
+        private ?string $description,
+        private string $slug
         ) {}
 
     public function getId(): int
@@ -38,6 +39,11 @@ class Illustration
     {
         return $this->description;
     }
+
+    public function getSlug(): string
+    {
+        return $this->slug;
+    }
 }
 
 class IllustrationRepository
@@ -49,7 +55,7 @@ class IllustrationRepository
         $media = new Media();
         $media->connection = new DatabaseConnection();
         $statement = $this->connection->getConnection()->query(
-            "SELECT id, name, DATE_FORMAT(date, '%d-%m-%y') AS french_date, description FROM illustration"
+            "SELECT id, name, DATE_FORMAT(date, '%d-%m-%y') AS french_date, description, slug FROM illustration"
         );
         $illustrations = [];
         while ($row = $statement->fetch()) {
@@ -57,7 +63,8 @@ class IllustrationRepository
                 $row['id'],
                 $row['name'],
                 $row['french_date'],
-                $row['description']
+                $row['description'],
+                $row['slug']
             );
             $illustration->file_path = $media->getMediasByEntityIdAndType($illustration->getId(), 'illustration');
             $illustrations[] = $illustration;
@@ -68,17 +75,17 @@ class IllustrationRepository
         return $illustrations;
     }
 
-    public function getIllustrationById(int $id): ?Illustration
+    public function getIllustrationBySlug(string $slug): ?Illustration
     {
         $media = new Media();
         $media->connection = new DatabaseConnection();
         $statement = $this->connection->getConnection()->query(
-            "SELECT id, name, DATE_FORMAT(date, '%d-%m-%y') AS french_date, description FROM illustration WHERE id = $id"
+            "SELECT id, name, DATE_FORMAT(date, '%d-%m-%y') AS french_date, description, slug FROM illustration WHERE slug = '$slug'"
         );
         $row = $statement->fetch();
         if($row) {
-            $illustration = new Illustration($row['id'], $row['name'], $row['french_date'], $row['description']);
-            $illustration->medias = $media->getMediasByEntityIdAndType($id, 'illustration');
+            $illustration = new Illustration($row['id'], $row['name'], $row['french_date'], $row['description'], $row['slug']);
+            $illustration->medias = $media->getMediasByEntityIdAndType($illustration->getId(), 'illustration');
             return $illustration;
         }
         return null;

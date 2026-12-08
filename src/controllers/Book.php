@@ -12,12 +12,12 @@ use Application\Controllers\AllBooks\AllBooks;
 
 class Book
 {
-    public function execute(int $id): void
+    public function execute(string $slug): void
     {
         $BookRepository = new BookRepository();
         $BookRepository->connection = new DatabaseConnection();
 
-        $book = $BookRepository->getBookById($id);
+        $book = $BookRepository->getBookBySlug($slug);
         
         if($book) {
             require('templates/front/book.php');
