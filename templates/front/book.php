@@ -1,6 +1,6 @@
 <?php 
 $title = 'Lucie Castel';
-$css = '<link href="./assets/css/detail.css" rel="stylesheet" />';
+$css = '<link href="' . BASE_URL . '/assets/css/detail.css" rel="stylesheet" />';
 ?>
 
 <?php ob_start(); ?>
@@ -8,7 +8,7 @@ $css = '<link href="./assets/css/detail.css" rel="stylesheet" />';
 <main>
     <div class="detail-pictures">
         <?php foreach ($book->medias as $m) { ?>
-            <img src="<?= $m; ?>" alt="Image du livre <?= $book->getName(); ?>" title="<?= $book->getName(); ?>">
+            <img src="<?= BASE_URL . '/' . $m; ?>" alt="Image du livre <?= $book->getName(); ?>" title="<?= $book->getName(); ?>">
         <?php } ?>
     </div>
     <div class="about">

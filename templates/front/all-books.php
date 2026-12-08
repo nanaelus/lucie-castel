@@ -1,6 +1,6 @@
 <?php 
 $title = 'Lucie Castel';
-$css = '<link href="./assets/css/overview-page.css" rel="stylesheet" />';
+$css = '<link href="' . BASE_URL . '/assets/css/overview-page.css" rel="stylesheet" />';
 ?>
 
 <?php ob_start(); ?>
@@ -10,7 +10,7 @@ $css = '<link href="./assets/css/overview-page.css" rel="stylesheet" />';
 <?php if ($books) {
     foreach ($books as $b) { ?>
     <div class="book">
-        <a href="index.php?action=tous-mes-livres&slug=<?= $b->getSlug() ?>"><img class="item-img" src="<?= $b->file_path ? $b->file_path : 'assets/img/none.jpg' ?>" alt="Couverture du livre <?= $b->getName() ?>" title="<?= $b->getName() ?>"></a>
+        <a href="<?= BASE_URL ?>/mes-livres/<?= $b->getSlug() ?>"><img class="item-img" src="<?= BASE_URL . '/' . ($b->file_path ? $b->file_path : 'assets/img/none.jpg') ?>" alt="Couverture du livre <?= $b->getName() ?>" title="<?= $b->getName() ?>"></a>
     </div>
     <?php } 
 } else {

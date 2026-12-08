@@ -1,6 +1,6 @@
 <?php 
 $title = "Lucie Castel"; 
-$css = '<link href="./assets/css/contact.css" rel="stylesheet">';
+$css = '<link href="' . BASE_URL . '/assets/css/contact.css" rel="stylesheet">';
 ?>
 
 
@@ -8,7 +8,7 @@ $css = '<link href="./assets/css/contact.css" rel="stylesheet">';
 
 <main>
     <section class="contact">
-        <img src="assets/img/none.jpg" alt="Photo de Lucie Castel" title="Lucie Castel" class="contact-image">
+        <img src="<?= BASE_URL ?>/assets/img/none.jpg" alt="Photo de Lucie Castel" title="Lucie Castel" class="contact-image">
 
         <div class="contact-text">
             <h3>Ma vie mon oeuvre</h3>

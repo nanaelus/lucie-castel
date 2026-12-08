@@ -1,11 +1,11 @@
 <?php 
 $title = 'Lucie Castel';
-$css = "<link href='./assets/css/workshop.css' rel='stylesheet' />";
+$css = "<link href='" . BASE_URL . "/assets/css/workshop.css' rel='stylesheet' />";
 ?>
 
 <?php ob_start(); ?>
 <header>
-        <img src="<?= $banner ; ?>" alt="Bannière de la page">
+        <img src="<?= BASE_URL . '/' . $banner ; ?>" alt="Bannière de la page">
 </header>
 <main>
     <?php foreach ($workshops as $w) { ?>

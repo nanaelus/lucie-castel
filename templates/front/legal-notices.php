@@ -1,6 +1,6 @@
 <?php
 $title = 'Lucie Castel';
-$css = '<link href="./assets/css/legal-notices.css" rel="stylesheet" />';
+$css = '<link href="' . BASE_URL . '/assets/css/legal-notices.css" rel="stylesheet" />';
 ?>
 <?php ob_start(); ?>
 
@@ -26,7 +26,7 @@ $css = '<link href="./assets/css/legal-notices.css" rel="stylesheet" />';
 
   <section>
     <h2>Données personnelles</h2>
-    <p>Voir la <a href="?action=politique-confidentialite">politique de confidentialité</a>.</p>
+    <p>Voir la <a href="<?= BASE_URL ?>/politique-confidentialite">politique de confidentialité</a>.</p>
   </section>
 
   <section>

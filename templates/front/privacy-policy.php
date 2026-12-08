@@ -1,6 +1,6 @@
 <?php
 $title = 'Lucie Castel';
-$css = '<link href="./assets/css/legal-notices.css" rel="stylesheet" />';
+$css = '<link href="' . BASE_URL . '/assets/css/legal-notices.css" rel="stylesheet" />';
 ?>
 <?php ob_start(); ?>
 
