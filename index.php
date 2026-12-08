@@ -33,8 +33,8 @@ try {
                 (new AllBooks())->execute();
             }
         } elseif ($_GET['action'] === 'toutes-mes-illustrations') {
-            if(isset($_GET['id']) && $_GET['id'] > 0) {
-                (new Illustration())->execute((int)$_GET['id']);
+            if(isset($_GET['slug']) && $_GET['slug'] !== '') {
+                (new Illustration())->execute($_GET['slug']);
             } else {
                 (new AllIllustrations())->execute();
             }

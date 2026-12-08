@@ -9,7 +9,7 @@ $css = '<link href="./assets/css/overview-page.css" rel="stylesheet" />';
 <?php if ($illustrations) {
     foreach ($illustrations as $i) { ?>
     <div class="book">
-        <a href="index.php?action=toutes-mes-illustrations&id=<?= $i->getId() ?>"><img class="item-img" src="<?= $i->file_path[0] ? $i->file_path[0] : 'assets/img/none.jpg'; ?>" alt="Illustration : <?= $i->getName(); ?>" title="<?= $i->getName(); ?>"></a>
+        <a href="index.php?action=toutes-mes-illustrations&slug=<?= $i->getSlug() ?>"><img class="item-img" src="<?= $i->file_path[0] ? $i->file_path[0] : 'assets/img/none.jpg'; ?>" alt="Illustration : <?= $i->getName(); ?>" title="<?= $i->getName(); ?>"></a>
     </div>
     <?php } 
 } else {

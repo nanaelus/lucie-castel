@@ -10,12 +10,12 @@ use Application\Controllers\AllIllustrations\AllIllustration;
 
 class Illustration
 {
-    public function execute(int $id): void
+    public function execute(string $slug): void
     {
         $illustrationRepository = new IllustrationRepository();
         $illustrationRepository->connection = new DatabaseConnection();
 
-        $illustration = $illustrationRepository->getIllustrationById($id);
+        $illustration = $illustrationRepository->getIllustrationBySlug($slug);
 
         if($illustration) {
             require('templates/front/illustration.php');
