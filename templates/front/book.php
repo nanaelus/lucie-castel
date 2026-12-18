@@ -14,10 +14,10 @@ $css = '<link href="' . BASE_URL . '/assets/css/detail.css" rel="stylesheet" />'
     <div class="about">
         <div class="sticky">
             <h1><?php echo $book->getName(); ?></h1>
-            <p><?php echo $book->getAttendees(); ?></p>
-            <p><?php echo $book->getSummary(); ?></p>
-            <p>ISBN: <?php echo $book->getIsbn(); ?></p>
-            <p>Plus d'info<p>
+            <p class="attendees"><?php echo $book->getAttendees(); ?></p>
+            <p class="summary"><?php echo $book->getSummary(); ?></p>
+            <p class="isbn">ISBN: <?php echo $book->getIsbn(); ?></p>
+            <p class="more">Plus d'info<p>
         </div>
     </div>
     
