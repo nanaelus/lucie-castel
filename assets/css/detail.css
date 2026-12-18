@@ -40,3 +40,28 @@ h1 {
 p {
     margin: 20px 0;
 }
+
+@media screen and (max-width: 768px) {
+    main {
+        flex-direction: column;
+        padding-left: 1em;
+        padding-right: 1em;
+    }
+
+    .about,
+    .sticky {
+        display: contents;
+    }
+
+    .about {
+        margin-left: 0;
+        padding: 0;
+    }
+
+    .sticky h1         { order: 1; }
+    .detail-pictures   { order: 2; flex-basis: auto; }
+    .attendees         { order: 3; }
+    .summary           { order: 4; }
+    .isbn              { order: 5; }
+    .more              { order: 6; }
+}

@@ -14,8 +14,8 @@ $css = '<link href="' . BASE_URL . '/assets/css/detail.css" rel="stylesheet" />'
     <div class="about">
         <div class="sticky">
             <h1><?= $illustration->getName(); ?></h1>
-            <p>Date: <?= $illustration->getDate(); ?></p>
-            <p>Description : <?= $illustration->getDescription(); ?></p>
+            <p class="attendees">Date: <?= $illustration->getDate(); ?></p>
+            <p class="summary">Description : <?= $illustration->getDescription(); ?></p>
         </div>
     </div>
 </main>
