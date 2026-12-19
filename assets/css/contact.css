@@ -1,6 +1,6 @@
 main {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
 }
 
 .contact,
@@ -74,6 +74,7 @@ textarea {
 input, textarea {
     border: 1px solid #ccc;
     padding: 12px;
+    width: 100%;
 }
 
 .input-grid {
@@ -99,17 +100,51 @@ button:hover {
 
 @media screen and (max-width: 768px) {
     .contact {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
+        display: block;               /* au lieu de flex + align-items: center */
+        padding: 15px;
     }
 
     .img-legend {
-        display: flex;
-        flex-direction: column;
+        float: none;
+        width: min(100%, 250px);
+        margin: 0 auto 15px;
+    }
+
+    .contact-image {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: none;
+        height: auto;
+        aspect-ratio: 1 / 1;
     }
 
     .contact-text {
-        margin: 15px;
+        margin: 0;
+        text-align: justify;
+    }
+
+    .contact-formulaire {
+        padding: 15px;
+    }
+
+    fieldset {
+        padding: 20px 15px 10px;
+    }
+
+    .form-row {
+        margin: 0;
+    }
+
+    .input-grid {
+        grid-template-columns: 1fr;
+    }
+
+    textarea {
+        grid-column: auto;
+    }
+
+    button {
+        width: 50%;
     }
 }
