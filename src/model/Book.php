@@ -7,7 +7,7 @@ namespace Application\Model\Book;
 use Application\Lib\Database\DatabaseConnection;
 use Application\Model\Media\Media;
 
-require_once('src/Lib/Database.php');
+require_once('src/lib/Database.php');
 
 class Book
 {

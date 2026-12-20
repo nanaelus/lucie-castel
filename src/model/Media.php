@@ -6,7 +6,7 @@ namespace Application\Model\Media;
 
 use Application\Lib\Database\DatabaseConnection;
 
-require_once('src/Lib/Database.php');
+require_once('src/lib/Database.php');
 
 class Media
 {
