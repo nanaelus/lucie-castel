@@ -56,6 +56,11 @@ class Book
     {
         return $this->slug;
     }
+
+    public function setFilePath(?string $file_path): void
+{
+    $this->file_path = $file_path;
+}
 }
 
 class BookRepository
@@ -79,7 +84,7 @@ class BookRepository
         $books = [];
         while ($row = $statement->fetch()) {
             $book = new Book($row['id'], $row['name'], $row['french_date'], $row['attendees'], $row['summary'], $row['isbn'], $row['slug']);
-            $book->file_path = $media->getMainMediaByEntityIdAndType($book->getId(), 'book');
+            $book->setFilePath($media->getMainMediaByEntityIdAndType($book->getId(), 'book'));
             $books[] = $book;
         }
         if (empty($books)) {
@@ -104,7 +109,7 @@ class BookRepository
         $books = [];
         while ($row = $statement->fetch()) {
             $book = new Book($row['id'], $row['name'], $row['french_date'], $row['attendees'], $row['summary'], $row['isbn'], $row['slug']);
-            $book->file_path = $media->getMainMediaByEntityIdAndType($book->getId(), 'book');
+            $book->setFilePath($media->getMainMediaByEntityIdAndType($book->getId(), 'book'));
             $books[] = $book;
         }
         if (empty($books)) {
