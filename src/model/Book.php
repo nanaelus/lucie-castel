@@ -57,10 +57,15 @@ class Book
         return $this->slug;
     }
 
+    public function getFilePath(): ?string
+    {
+        return $this->file_path;
+    }
+
     public function setFilePath(?string $file_path): void
-{
-    $this->file_path = $file_path;
-}
+    {
+        $this->file_path = $file_path;
+    }
 }
 
 class BookRepository
