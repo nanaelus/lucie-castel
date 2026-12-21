@@ -7,7 +7,7 @@ $css = '<link href="' . BASE_URL . '/assets/css/detail.css" rel="stylesheet" />'
 
 <main>
     <div class="detail-pictures">
-        <?php foreach ($illustration->medias as $m) { ?>
+        <?php foreach ($illustration->getMedias() as $m) { ?>
             <img src="<?= BASE_URL . '/' . $m ; ?>" alt="Illustration : <?= $illustration->getName(); ?>" title="<?= $illustration->getName(); ?>">
         <?php } ?>
     </div>

@@ -18,7 +18,9 @@ class Book
         private string $attendees,
         private string $summary,
         private ?string $isbn,
-        private string $slug
+        private string $slug,
+        private ?string $file_path = null,
+        private ?array $medias = null
         ) {}
 
     public function getId(): int
@@ -55,6 +57,26 @@ class Book
     {
         return $this->slug;
     }
+
+    public function getFilePath(): ?string
+    {
+        return $this->file_path;
+    }
+
+    public function setFilePath(?string $file_path): void
+    {
+        $this->file_path = $file_path;
+    }
+
+    public function setMedias(?array $medias): void
+    {
+        $this->medias = $medias;
+    }
+
+    public function getMedias(): ?array
+    {
+        return $this->medias;
+    }
 }
 
 class BookRepository
@@ -78,7 +100,7 @@ class BookRepository
         $books = [];
         while ($row = $statement->fetch()) {
             $book = new Book($row['id'], $row['name'], $row['french_date'], $row['attendees'], $row['summary'], $row['isbn'], $row['slug']);
-            $book->file_path = $media->getMainMediaByEntityIdAndType($book->getId(), 'book');
+            $book->setFilePath($media->getMainMediaByEntityIdAndType($book->getId(), 'book'));
             $books[] = $book;
         }
         if (empty($books)) {
@@ -103,7 +125,7 @@ class BookRepository
         $books = [];
         while ($row = $statement->fetch()) {
             $book = new Book($row['id'], $row['name'], $row['french_date'], $row['attendees'], $row['summary'], $row['isbn'], $row['slug']);
-            $book->file_path = $media->getMainMediaByEntityIdAndType($book->getId(), 'book');
+            $book->setFilePath($media->getMainMediaByEntityIdAndType($book->getId(), 'book'));
             $books[] = $book;
         }
         if (empty($books)) {
@@ -122,7 +144,7 @@ class BookRepository
         $row = $statement->fetch();
         if ($row) {
             $book = new Book($row['id'], $row['name'], $row['french_date'], $row['attendees'], $row['summary'], $row['isbn'], $row['slug']);
-            $book->medias = $media->getMediasByEntityIdAndType($book->getId(), 'book');
+            $book->setMedias($media->getMediasByEntityIdAndType($book->getId(), 'book'));
             return $book;
         }
         return null;

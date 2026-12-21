@@ -1,5 +1,7 @@
 <?php
-define('BASE_URL', '/site-lucie');
+$scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+$folder = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'])), '/');
+define('BASE_URL', $scheme . '://' . $_SERVER['HTTP_HOST'] . $folder);
 
 require_once('src/controllers/Homepage.php');
 require_once('src/controllers/AllBooks.php');
