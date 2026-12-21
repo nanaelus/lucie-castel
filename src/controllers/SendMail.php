@@ -14,7 +14,7 @@ class SendMail
     {
         $mailer = new Mailer();
 
-        $message = "Nouveau message de ${input['name']} (${input['email']}) :\n\n${input['message']}";
+        $message = "Nouveau message de {$input['name']} ({$input['email']}) :\n\n{$input['message']}";
 
         $ok = $mailer->send('nanaelus@gmail.com', 'Nouveau message du formulaire de contact', $message); // TODO : Remplacer par l'adresse email de Lucie
         if ($ok) {

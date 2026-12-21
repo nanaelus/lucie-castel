@@ -18,7 +18,8 @@ class Book
         private string $attendees,
         private string $summary,
         private ?string $isbn,
-        private string $slug
+        private string $slug,
+        private ?string $file_path = null
         ) {}
 
     public function getId(): int

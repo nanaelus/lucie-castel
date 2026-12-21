@@ -10,6 +10,8 @@ require_once('src/lib/Database.php');
 
 class Media
 {
+    public ?DatabaseConnection $connection = null;
+    
     public function getMainMediaByEntityIdAndType(int $entityId, string $type): ?string
     {
         $statement = $this->connection->getConnection()->prepare(
