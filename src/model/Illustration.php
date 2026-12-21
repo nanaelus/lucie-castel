@@ -17,7 +17,9 @@ class Illustration
         private string $name,
         private ?string $date,
         private ?string $description,
-        private string $slug
+        private string $slug,
+        private ?array $file_path = null,
+        private ?array $medias = null
         ) {}
 
     public function getId(): int
@@ -44,6 +46,26 @@ class Illustration
     {
         return $this->slug;
     }
+
+    public function getFilePath(): ?array
+    {
+        return $this->file_path;
+    }
+
+    public function setFilePath(?array $file_path): void
+    {
+        $this->file_path = $file_path;
+    }
+
+    public function setMedias(?array $medias): void
+    {
+        $this->medias = $medias;
+    }
+
+    public function getMedias(): ?array
+    {
+        return $this->medias;
+    }
 }
 
 class IllustrationRepository
@@ -66,7 +88,7 @@ class IllustrationRepository
                 $row['description'],
                 $row['slug']
             );
-            $illustration->file_path = $media->getMediasByEntityIdAndType($illustration->getId(), 'illustration');
+            $illustration->setFilePath($media->getMediasByEntityIdAndType($illustration->getId(), 'illustration'));
             $illustrations[] = $illustration;
         }
         if (empty($illustrations)) {
@@ -85,7 +107,7 @@ class IllustrationRepository
         $row = $statement->fetch();
         if($row) {
             $illustration = new Illustration($row['id'], $row['name'], $row['french_date'], $row['description'], $row['slug']);
-            $illustration->medias = $media->getMediasByEntityIdAndType($illustration->getId(), 'illustration');
+            $illustration->setMedias($media->getMediasByEntityIdAndType($illustration->getId(), 'illustration'));
             return $illustration;
         }
         return null;
